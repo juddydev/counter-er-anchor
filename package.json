@@ -1,21 +1,32 @@
 {
   "license": "ISC",
   "scripts": {
-    "build": "PATH=\"$HOME/.local/share/solana/install/active_release/bin:$PATH\" anchor build",
+    "test": "ts-mocha -p ./tsconfig.json -t 1000000 \"tests/**/*.ts\"",
+    "test:init": "ts-mocha -p ./tsconfig.json -t 1000000 \"tests/initialize.ts\"",
+    "test:increment": "ts-mocha -p ./tsconfig.json -t 1000000 \"tests/increment.ts\"",
+    "test:delegate": "ts-mocha -p ./tsconfig.json -t 1000000 \"tests/delegate.ts\"",
+    "test:undelegate": "ts-mocha -p ./tsconfig.json -t 1000000 \"tests/undelegate.ts\"",
+    "test:commit": "ts-mocha -p ./tsconfig.json -t 1000000 \"tests/commit.ts\"",
+    "test:increment-and-commit": "ts-mocha -p ./tsconfig.json -t 1000000 \"tests/increment-and-commit.ts\"",
+    "test:increment-and-undelegate": "ts-mocha -p ./tsconfig.json -t 1000000 \"tests/increment-and-undelegate.ts\"",
     "lint:fix": "prettier */*.js \"*/**/*{.js,.ts}\" -w",
     "lint": "prettier */*.js \"*/**/*{.js,.ts}\" --check"
   },
   "dependencies": {
-    "@coral-xyz/anchor": "^0.32.1"
+    "@coral-xyz/anchor": "^0.32.1",
+    "@magicblock-labs/ephemeral-rollups-kit": "^0.8.5",
+    "@solana-program/system": "^0.8.0",
+    "@solana/kit": "^3.0.3",
+    "@solana/web3.js": "^1.95.0"
   },
   "devDependencies": {
-    "chai": "^4.3.4",
-    "mocha": "^9.0.3",
-    "ts-mocha": "^10.0.0",
     "@types/bn.js": "^5.1.0",
     "@types/chai": "^4.3.0",
     "@types/mocha": "^9.0.0",
-    "typescript": "^5.7.3",
-    "prettier": "^2.6.2"
+    "chai": "^4.3.4",
+    "mocha": "^9.0.3",
+    "prettier": "^2.6.2",
+    "ts-mocha": "^10.0.0",
+    "typescript": "^5.7.3"
   }
 }

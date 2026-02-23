@@ -1,7 +1,52 @@
+# Anchor build artifacts
 .anchor
-.DS_Store
 target
-**/*.rs.bk
-node_modules
 test-ledger
+
+# macOS system files
+.DS_Store
+
+# Rust backup files
+**/*.rs.bk
+
+# Node modules
+node_modules
+
+# Yarn v2 and above install artifacts
 .yarn
+.pnp.*
+.yarnrc.yml
+
+# TypeScript build output (if any)
+dist
+build
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# VSCode settings
+.vscode
+
+# IDE/editor files
+.idea
+*.swp
+
+# Coverage reports
+coverage
+*.lcov
+
+# Test output
+*.log
+
+# Misc
+*.local
+# End of Selection
+```

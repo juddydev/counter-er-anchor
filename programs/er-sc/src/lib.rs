@@ -1,9 +1,9 @@
 use anchor_lang::prelude::*;
-use ephemeral_rollups_sdk::anchor::{commit, delegate};
+use ephemeral_rollups_sdk::anchor::{commit, delegate, ephemeral};
 use ephemeral_rollups_sdk::cpi::DelegateConfig;
 use ephemeral_rollups_sdk::ephem::{commit_accounts, commit_and_undelegate_accounts};
 
-declare_id!("GnYoN5vp13FE243n1aoSBAipbWtefQk2uzhQyfLTVDL5");
+declare_id!("3iw5owH1CyNMvkQZ1nXfCEEYkCMnmvFATBsiVZ8k41Zh");
 
 pub const COUNTER_SEED: &[u8] = b"counter";
 
